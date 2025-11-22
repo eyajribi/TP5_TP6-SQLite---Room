@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/nav_home">
+
+    <!-- Fragment Accueil -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.tp5.ui.home.HomeFragment"
+        android:label="Accueil"
+        tools:layout="@layout/fragment_home" >
+
+        <action
+            android:id="@+id/action_nav_home_to_nav_liste_etudiants"
+            app:destination="@id/nav_liste_etudiants" />
+
+        <action
+            android:id="@+id/action_nav_home_to_nav_ajout_etudiant"
+            app:destination="@id/nav_ajout_etudiant" />
+
+    </fragment>
+
+    <!-- Fragment Liste des Étudiants -->
+    <fragment
+        android:id="@+id/nav_liste_etudiants"
+        android:name="com.example.tp5.ui.liste.ListeEtudiantFragment"
+        android:label="Liste des Étudiants"
+        tools:layout="@layout/fragment_liste_etudiants" >
+
+        <!-- Action vers Ajout Étudiant -->
+        <action
+            android:id="@+id/action_nav_liste_etudiants_to_ajoutEtudiantFragment"
+            app:destination="@id/nav_ajout_etudiant" />
+
+        <!-- Action vers Détail Étudiant -->
+        <action
+            android:id="@+id/action_nav_liste_etudiants_to_detailEtudiantFragment"
+            app:destination="@id/detailEtudiantFragment" />
+
+        <!-- Action de retour depuis l'ajout -->
+        <action
+            android:id="@+id/action_nav_ajout_etudiant_to_nav_liste_etudiants"
+            app:destination="@id/nav_liste_etudiants"
+            app:popUpTo="@id/nav_ajout_etudiant"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Fragment Ajout Étudiant -->
+    <fragment
+        android:id="@+id/nav_ajout_etudiant"
+        android:name="com.example.tp5.ui.ajout.AjoutEtudiantFragment"
+        android:label="Ajouter un Étudiant"
+        tools:layout="@layout/fragment_ajout_etudiants" >
+
+        <!-- Action de retour vers la liste -->
+        <action
+            android:id="@+id/action_ajoutEtudiantFragment_to_listeEtudiantFragment"
+            app:destination="@id/nav_liste_etudiants"
+            app:popUpTo="@id/nav_ajout_etudiant"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Fragment Détail Étudiant -->
+    <fragment
+        android:id="@+id/detailEtudiantFragment"
+        android:name="com.example.tp5.ui.detail.DetailEtudiantFragment"
+        android:label="Détails de l'Étudiant"
+        tools:layout="@layout/fragment_detail_etudiant" >
+
+        <!-- Action de retour vers la liste -->
+        <action
+            android:id="@+id/action_detailEtudiantFragment_to_listeEtudiantFragment"
+            app:destination="@id/nav_liste_etudiants" />
+
+    </fragment>
+
+</navigation>

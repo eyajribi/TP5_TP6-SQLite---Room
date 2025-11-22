@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Gestion Étudiants</string>
+
+    <!-- Header navigation -->
+    <string name="nav_header_title">Gestion Étudiants</string>
+    <string name="nav_header_subtitle">TP5 - Fragments &amp; ViewModel</string>
+    <string name="nav_header_desc">Logo application</string>
+
+    <!-- Menu navigation -->
+    <string name="menu_home">Accueil</string>
+    <string name="menu_liste">Liste étudiants</string>
+    <string name="menu_ajout">Ajouter étudiant</string>
+    <string name="fab_description">Action flottante</string>
+    <!-- Titres fragments -->
+    <string name="title_home">Accueil</string>
+    <string name="title_liste">Liste des étudiants</string>
+    <string name="title_ajout">Ajouter un étudiant</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_detail">Détails</string>
+    <string name="detail_title">Détails de l\'Étudiant</string>
+</resources>

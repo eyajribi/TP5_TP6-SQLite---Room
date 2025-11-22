@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs modernes et sobres -->
+    <color name="colorPrimary">#FF1A56DB</color>
+    <color name="colorPrimaryDark">#FF1E40AF</color>
+    <color name="colorAccent">#FF06D6A0</color>
+
+
+    <color name="colorBackground">#FFFAFAFA</color>
+    <color name="colorSurface">#FFFFFFFF</color>
+
+
+    <color name="colorTextPrimary">#FF1F2937</color>
+    <color name="colorTextSecondary">#FF6B7280</color>
+    <color name="colorTextTertiary">#FF9CA3AF</color>
+</resources>
